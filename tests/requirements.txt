@@ -1,2 +1,2 @@
-coverage==7.17.0
+coverage==7.17.5
 hypothesis==6.170.12
